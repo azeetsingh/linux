@@ -1,10 +1,15 @@
- == My linux distribution == 
+echo "  == My linux distribution == " >> system-info
+
+
+
+lsb_release -a >> system-info 
 Distributor ID:	Ubuntu
 Description:	Ubuntu 26.04.1 LTS
 Release:	26.04
 Codename:	resolute
-
- == linux distribution in details ==
+echo "" >> system-info 
+echo " == linux distribution in details ==" >> system-info
+cat /etc/os-release >> system-info 
 PRETTY_NAME="Ubuntu 26.04.1 LTS"
 NAME="Ubuntu"
 VERSION_ID="26.04"
@@ -18,6 +23,7 @@ BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
 PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
 UBUNTU_CODENAME=resolute
 LOGO=ubuntu-logo
-
-== kernel info == 
+echo "" >> system-info 
+echo "== kernel info =="
+uname -a >> system-info   
 Linux Sirius 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
