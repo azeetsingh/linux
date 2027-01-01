@@ -1,0 +1,6 @@
+==distribution comparison==
+ choose ubuntu lts (long term support) if you want to host website and your company want to use cloud ,azure ,gcb then this option is best for you . It is stable , free , updates in every two year package manager apt 
+
+ choose debian is like parent of ubuntu it free and zero license working on web hosting docker etc generally need lowend pc more stable than ubuntu 
+
+ RHEL (red hat enterprise linux ) it is paid .  security is more advanced . used in banks . best stability . package manager is dnf 
